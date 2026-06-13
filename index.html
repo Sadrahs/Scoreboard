@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+          <style>
+            @font-face {
+                font-family: 'Cursed Timer ULiL';
+                src: url('./CursedTimerUlil-Aznm.ttf') format('truetype');
+                }
+          </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="sites">
+                <h3 class="title">HOME</h3>
+                <p class="score" id="homeS">
+                    0
+                </p>
+                <div class="buttons">
+                    <button id = "home1" onclick="home1()">+1</button>
+                    <button  id = "home2" onclick="home2()">+2</button>
+                    <button  id = "home3"  onclick="home3()">+3</button>
+                    
+                </div>
+            </div>
+
+
+            <div class="sites">
+                <h3 class="title">GUEST</h3>
+                <p class="score" id="awayS">
+                    0
+                </p>
+                <div class="buttons">
+                    <button  id = "away1" onclick="away1()"">+1</button>
+                    <button id = "away2"  onclick="away2()">+2</button>
+                    <button  id = "away3"  onclick="away3()">+3</button>
+                </div>
+            </div>
+
+        </div>
+        <button id ="new" onclick="newGame()">new game</button>
+        
+        <script src="index.js"></script>
+    </body>
+</html>
